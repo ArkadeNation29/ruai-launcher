@@ -1,0 +1,583 @@
+20 em 1 (Brazil)	BL
+4 PAK All Action (Australia) (Unl)	B
+94 Super World Cup Soccer (Korea) (En) (Unl)	B
+Ace of Aces (Europe, Brazil) (En)	BL
+Action Fighter (Japan, Europe) (En)	BL
+Action Fighter (Japan, Europe) (En) (Beta)	B
+Action Fighter (Taiwan) (En) (Unl)	B
+Action Fighter (USA, Europe, Brazil) (En) (Rev 1)	BL
+Addams Family, The (Europe)	BL
+Aerial Assault (Europe, Brazil) (En)	BL
+Aerial Assault (USA, Brazil) (En)	BL
+After Burner (World)	BL
+Agigongnyong Dooly (Korea) (Unl)	B
+Air Rescue (Europe, Brazil) (En)	BL
+Akai Koudan Zillion _ Zillion (Japan, Europe) (En,Ja)	B
+Aladdin (Europe, Brazil) (En)	BL
+Aleste (Japan) (En)	BL
+Alex Kidd - High-Tech World (USA, Europe, Brazil) (En)	BL
+Alex Kidd - High-Tech World (USA, Europe, Brazil) (En) (Beta)	B
+Alex Kidd - The Lost Stars (World)	BL
+Alex Kidd in Miracle World (USA, Europe)	BL
+Alex Kidd in Miracle World (USA, Europe, Brazil) (En) (Rev 1)	BL
+Alex Kidd in Miracle World (World) (En) (Sega Ages)	L
+Alex Kidd in Miracle World (World) (Ja) (Sega Ages)	L
+Alex Kidd in Shinobi World (USA, Europe, Brazil) (En)	BL
+Alex Kidd no Miracle World (Japan)	BL
+Alf (USA)	BL
+Alibaba and 40 Thieves (Korea) (En) (Unl)	B
+Alien 3 (Europe, Brazil) (En)	BL
+Alien Storm (Europe, Brazil) (En)	BL
+Alien Syndrome (Japan) (En)	BL
+Alien Syndrome (USA, Europe, Brazil) (En)	BL
+Alien Syndrome (USA, Europe, Brazil) (En) (Beta)	B
+Altered Beast (USA, Europe, Brazil) (En)	BL
+American Baseball (Europe, Brazil) (En)	BL
+American Pro Football (Europe)	BL
+Andre Agassi Tennis (Europe, Brazil) (En)	BL
+Anmitsu Hime (Japan)	BL
+Arcade Smash Hits (Europe)	BL
+Argos no Juujiken (Japan) (En)	BL
+Ariel - The Little Mermaid (Brazil) (En)	BL
+Ashura (Japan) (En)	BL
+Assault City (Europe) (Joypad)	BL
+Assault City (Europe, Brazil) (En) (Light Phaser)	B
+Assault City (USA, Europe, Brazil) (En) (Light Phaser)	L
+Asterix (Europe, Brazil) (En,Fr)	BL
+Asterix (Europe, Brazil) (En,Fr) (Rev 1)	BL
+Asterix and the Great Rescue (Europe, Brazil) (En,Fr,De,Es,It)	BL
+Asterix and the Secret Mission (Europe, Brazil) (En,Fr,De)	BL
+Astro Flash (Japan) (En)	BL
+Astro Warrior (Japan, USA, Brazil) (En)	BL
+Astro Warrior _ Pit Pot (Europe)	BL
+Aventuras da TV Colosso, As (Brazil)	BL
+Ayrton Senna's Super Monaco GP II (Europe, Brazil) (En)	BL
+Aztec Adventure (World)	BL
+Aztec Adventure _ Nazca '88 - The Golden Road to Paradise (World)	B
+Back to the Future Part II (Europe, Brazil) (En)	BL
+Back to the Future Part III (Europe)	BL
+Baku Baku (Brazil) (En)	BL
+Bank Panic (Europe, Brazil) (En)	BL
+Basketball Nightmare (Europe, Brazil) (En)	BL
+Basketball Nightmare (Europe, Brazil) (En) (Beta 1)	B
+Basketball Nightmare (Europe, Brazil) (En) (Beta 2)	B
+Batman Returns (Europe, Brazil) (En)	BL
+Battle Out Run (Europe, Brazil) (En)	BL
+Battlemaniacs (Brazil) (En)	BL
+Black Belt (USA, Europe, Brazil) (En)	BL
+Blade Eagle (World)	B
+Blade Eagle (World) (Beta 1)	B
+Blade Eagle (World) (Beta 2)	B
+Blade Eagle 3-D (World)	L
+Blade Eagle _ Blade Eagle 3-D (World)	B
+BMX Trial - Alex Kidd (Japan) (En)	BL
+Bobble Bobble (Korea) (En) (Unl)	B
+Bomber Raid (World)	BL
+Bonanza Bros. (Europe, Brazil) (En)	BL
+Bonkers Wax Up! (Brazil) (En)	BL
+Bram Stoker's Dracula (Europe)	BL
+Bubble Bobble (Europe, Brazil) (En)	BL
+Bubble Bobble _ Dragon Maze (Europe, Brazil) (En)	B
+Buggy Run (Europe, Brazil) (En)	BL
+California Games (USA, Europe, Brazil) (En)	BL
+California Games _ Jogos de Verao (USA, Europe, Brazil) (En)	B
+California Games II (Europe)	BL
+Captain Silver (Japan, Europe, Brazil) (En)	BL
+Captain Silver (USA)	BL
+Captain Silver (USA) (Beta)	B
+Casino Games (USA, Europe)	BL
+Castelo Ra-Tim-Bum (Brazil)	BL
+Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En)	BL
+Castle of Illusion Starring Mickey Mouse (USA, Europe, Brazil) (En) (Rev 1)	BL
+Champions of Europe (Europe, Brazil) (En)	BL
+Championship Hockey (Europe)	BL
+Chapolim x Dracula - Um Duelo Assustador (Brazil)	BL
+Cheese Cat-astrophe Starring Speedy Gonzales (Europe, Brazil) (En,Fr,De,Es)	BL
+Choplifter (Japan) (En) (Proto)	B
+Choplifter (USA, Europe, Brazil) (En)	BL
+Choplifter (USA, Europe, Brazil) (En) (Beta)	B
+Chouon Senshi Borgman (Japan)	BL
+Chouon Senshi Borgman (Japan) (Beta)	B
+Chuck Rock (Europe, Brazil) (En)	BL
+Chuck Rock II - Son of Chuck (Brazil) (En)	BL
+Chuck Rock II - Son of Chuck (Europe)	BL
+Circuit, The (Japan) (En)	BL
+Cloud Master (USA, Europe, Brazil) (En)	BL
+Columns (USA, Europe, Brazil) (En)	L
+Columns (USA, Europe, Brazil) (En) (Beta)	B
+Columns _ Shapes and Columns (USA, Europe, Brazil) (En)	B
+Comical Machine Gun Joe (Japan) (En)	BL
+Comical Machine Gun Joe (Taiwan) (En) (Unl)	B
+Cool Spot (Europe)	BL
+Cosmic Spacehead (Europe) (En,Fr,De,Es)	BL
+Cyber Shinobi, The (Europe, Brazil) (En)	BL
+Cyber Shinobi, The (Europe, Brazil) (En) (Beta)	B
+Cyborg Hunter (USA, Europe, Brazil) (En)	BL
+Cyborg Hunter (USA, Europe, Brazil) (En) (Beta)	B
+Cyborg Z (Korea) (En) (Unl)	B
+Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It)	BL
+Dallyeora Pigu-Wang (Korea) (Unl)	B
+Danan - The Jungle Fighter (Europe, Brazil) (En)	BL
+Dead Angle (USA, Europe, Brazil) (En)	BL
+Deep Duck Trouble Starring Donald Duck (Europe, Brazil) (En)	BL
+Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe, Brazil) (En,Fr,De,Es,It)	BL
+Desert Strike (Europe) (En,Fr,De,Es)	BL
+Dick Tracy (USA, Europe, Brazil) (En)	BL
+Dinobasher Starring Bignose the Caveman (Europe) (Proto)	B
+Dinosaur Dooley, The (Korea) (En) (Unl)	B
+Doki Doki Penguin Land - Uchuu Daibouken (Japan) (En)	BL
+Doki Doki Penguin Land - Uchuu Daibouken (Japan) (En) (Beta)	B
+Double Dragon (World)	BL
+Double Hawk (Europe)	BL
+Double Hawk (Europe) (Beta)	B
+Double Target - Cynthia no Nemuri (Japan) (En)	BL
+Dr. HELLO (Korea) (En) (Unl)	B
+Dr. Robotnik's Mean Bean Machine (Europe, Brazil) (En)	BL
+Dragon - The Bruce Lee Story (Europe)	BL
+Dragon Crystal (Europe, Brazil) (En)	BL
+Dynamite Duke (Europe, Brazil) (En)	BL
+Dynamite Dux (Europe, Brazil) (En)	BL
+Dynamite Headdy (Brazil) (En)	BL
+E-SWAT (USA, Europe, Brazil) (En)	BL
+E-SWAT (USA, Europe, Brazil) (En) (Beta 1)	B
+E-SWAT (USA, Europe, Brazil) (En) (Beta 2)	B
+E-SWAT (USA, Europe, Brazil) (En) (Beta 3)	B
+E-SWAT (USA, Europe, Brazil) (En) (Rev A)	BL
+Eagles 5 (Korea) (En) (Unl)	B
+Earthworm Jim (Brazil) (En)	BL
+Ecco - The Tides of Time (Brazil)	BL
+Ecco The Dolphin (Europe, Brazil) (En)	BL
+Enduro Racer (Japan) (En)	BL
+Enduro Racer (USA, Europe, Brazil) (En)	L
+Enduro Racer _ Super Cross (USA, Europe, Brazil) (En)	B
+F-1 Spirit - The Way to Formula-1 (Korea) (En) (Unl)	B
+F-16 Fighter (USA, Europe, Brazil) (En)	L
+F-16 Fighting Falcon (Japan) (En)	BL
+F-16 Fighting Falcon (Taiwan) (En) (Unl)	B
+F-16 Fighting Falcon (USA)	BL
+F-16 Fighting Falcon _ F-16 Fighter _ F16 Falcon Fighter (USA, Europe, Brazil) (En)	B
+F1 (Europe, Brazil) (En)	BL
+FA Tetris (Korea) (En) (Unl)	B
+Family Games (Japan) (En)	BL
+Fantastic Dizzy (Europe) (En,Fr,De,Es,It)	BL
+Fantasy Zone (Japan) (En)	BL
+Fantasy Zone (Taiwan) (En) (Unl)	B
+Fantasy Zone (World) (Beta)	B
+Fantasy Zone (World) (Rev 1)	BL
+Fantasy Zone - The Maze (USA, Europe, Brazil) (En)	BL
+Fantasy Zone II (USA, Europe, Brazil) (En)	BL
+Fantasy Zone II - Opa-Opa no Namida (Japan) (En)	BL
+Ferias Frustradas do Pica Pau (Brazil)	BL
+FIFA International Soccer (Brazil) (En,Es,Pt)	BL
+Final Bubble Bobble (Japan)	BL
+Fire _ Forget II (Europe)	BL
+Fire _ Ice (Brazil) (En)	BL
+Flash, The (Europe, Brazil) (En)	BL
+Flashpoint (Korea) (En) (Unl)	B
+Flintstones, The (Europe, Brazil) (En)	BL
+Forgotten Worlds (Europe, Brazil) (En)	BL
+Fushigi no Oshiro Pit Pot (Japan) (En)	BL
+G-LOC - Air Battle (Europe, Brazil) (En)	BL
+Gaegujangi Kkachi (Korea) (Unl)	B
+Gain Ground (Europe, Brazil) (En)	BL
+Gain Ground (Europe, Brazil) (En) (Beta)	B
+Galactic Protector (Japan) (En)	BL
+Galaxy Force (Europe, Brazil) (En)	BL
+Galaxy Force (USA)	BL
+Game Box Serie Esportes Radicais (Brazil) (En)	BL
+Gangcheol RoboCop (Korea) (En) (Unl)	B
+Gangster Town (USA, Europe, Brazil) (En)	BL
+Gauntlet (Europe, Brazil) (En)	BL
+George Foreman's KO Boxing (Europe, Brazil) (En)	BL
+Geraldinho (Brazil) (En)	BL
+Ghost House (Japan) (En)	BL
+Ghost House (USA, Europe, Brazil) (En)	BL
+Ghost House (USA, Europe, Brazil) (En) (Beta)	B
+Ghostbusters (USA, Europe, Brazil) (En)	BL
+Ghouls'n Ghosts (USA, Europe, Brazil) (En)	BL
+Global Defense (USA, Europe, Brazil) (En)	BL
+Global Defense (USA, Europe, Brazil) (En) (Beta)	B
+Global Gladiators (Europe, Brazil) (En)	BL
+Gokuaku Doumei Dump Matsumoto (Japan) (En)	BL
+Golden Axe (USA, Europe, Brazil) (En)	BL
+Golden Axe Warrior (USA, Europe, Brazil) (En)	BL
+Golfamania (Europe, Brazil) (En)	BL
+Golfamania (Europe, Brazil) (En) (Beta)	B
+Golvellius - SRAM save [Hack by Ichigobankai]	B
+Golvellius - Valley of Doom (USA, Europe, Brazil) (En)	BL
+GP Rider (Europe, Brazil) (En)	BL
+Great Baseball (Japan) (En)	BL
+Great Baseball (USA, Europe)	BL
+Great Basketball (World)	BL
+Great Football (World)	BL
+Great Golf (Japan) (En)	BL
+Great Golf (Korea) (En) (Unl)	B
+Great Golf (World)	L
+Great Golf (World) (Beta)	B
+Great Golf _ Masters Golf (World)	B
+Great Ice Hockey (Japan, USA) (En)	BL
+Great Soccer (Europe)	BL
+Great Soccer (Japan) (En)	BL
+Great Soccer (Taiwan) (En) (Unl)	B
+Great Tennis (Japan) (En)	BL
+Great Volleyball (Japan) (En)	BL
+Great Volleyball (USA, Europe, Brazil) (En)	BL
+Haja no Fuuin (Japan)	BL
+Hang On (Europe)	BL
+Hang On (Europe) (Beta)	B
+Hang On (Japan) (En)	BL
+Hang On _ Astro Warrior (USA)	BL
+Hang On _ Safari Hunt (USA)	BL
+Hang On _ Safari Hunt (USA) (Beta)	B
+Heavyweight Champ (Europe, Brazil) (En)	BL
+Heroes of the Lance (Europe, Brazil) (En)	BL
+Heroes of the Lance (Europe, Brazil) (En) (Beta)	B
+High School! Kimengumi (Japan)	BL
+High School! Kimengumi (Japan) [T-En by SMS Power!]	B
+Hokuto no Ken (Japan)	BL
+Hokuto no Ken (Japan) [T-En by phalanX]	B
+Hokuto no Ken (Taiwan) (Ja) (Unl)	B
+Home Alone (Europe)	BL
+Hook (Europe) (Proto)	B
+Hoshi wo Sagashite... (Japan)	BL
+Hoshi wo Sagashite... (Japan) [T-En by filler and SSTranslations]	B
+Hoshi wo Sagasite... (Japan) [T-En by filler and SSTranslations]	B
+Hwarang-ui Geom (Korea) (Unl)	B
+Impossible Mission (Europe, Brazil) (En)	BL
+Impossible Mission (Europe, Brazil) (En) (Beta)	B
+Incredible Crash Dummies, The (Europe, Brazil) (En)	BL
+Incredible Hulk, The (Europe, Brazil) (En)	BL
+Indiana Jones and the Last Crusade (Europe, Brazil) (En)	BL
+Indiana Jones and the Last Crusade (USA) (Proto)	B
+James 'Buster' Douglas Knockout Boxing (USA)	BL
+James 'Buster' Douglas Knockout Boxing (USA) (Sample)	B
+James Bond 007 - The Duel (Brazil) (En)	BL
+James Bond 007 - The Duel (Europe)	BL
+James Pond 2 - Codename RoboCod (Europe, Brazil) (En)	BL
+Jang Pung 3 (Korea) (En) (Unl)	B
+Janggun-ui Adeul (Korea) (Unl)	B
+Joe Montana Football (USA, Europe, Brazil) (En)	BL
+Jogos de Verao II (Brazil) (En)	L
+Jungle Book, The (Europe, Brazil) (En)	BL
+Jurassic Park (Europe, Brazil) (En)	BL
+Kenseiden (Japan)	BL
+Kenseiden (USA, Europe, Brazil) (En)	BL
+King's Quest - Quest for the Crown (USA)	BL
+King's Quest - Quest for the Crown (USA) (Beta 1)	B
+King's Quest - Quest for the Crown (USA) (Beta 2)	B
+KLAX (Europe)	BL
+Krusty's Fun House (Europe, Brazil) (En)	BL
+Kujaku Ou (Japan)	BL
+Kung Fu Kid (USA, Europe, Brazil) (En)	BL
+Land of Illusion Starring Mickey Mouse (Europe, Brazil) (En)	BL
+Laser Ghost (Europe)	BL
+Legend of Illusion Starring Mickey Mouse (Brazil) (En)	BL
+Lemmings (Europe) (Beta)	B
+Lemmings (Europe, Brazil) (En)	BL
+Line of Fire (Europe, Brazil) (En)	BL
+Lion King, The (Europe, Brazil) (En)	BL
+Lord of Sword (Japan)	BL
+Lord of the Sword (USA, Europe, Brazil) (En)	BL
+Loretta no Shouzou - Sherlock Holmes (Japan)	BL
+Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En)	BL
+Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil) (En) (Beta)	B
+Mahjong (Hong Kong) (Ja)	B
+Mahjong Sengoku Jidai (Japan)	BL
+Mahjong Sengoku Jidai (Japan) (Beta)	B
+Makai Retsuden (Japan)	BL
+Maou Golvellius (Japan)	BL
+Maou Golvellius (Japan) (Beta)	B
+Marble Madness (Europe)	BL
+Marksman Shooting _ Trap Shooting (USA, Brazil) (En)	BL
+Marksman Shooting _ Trap Shooting _ Safari Hunt (Europe)	BL
+Master of Darkness (Europe, Brazil) (En)	BL
+Masters of Combat (Europe, Brazil) (En)	BL
+Maze Hunter 3-D (USA, Europe, Brazil) (En)	BL
+Maze Walker (Japan) (En)	BL
+Megumi Rescue (Japan) (En)	BL
+Mercs (Europe, Brazil) (En)	BL
+Michael Jackson's Moonwalker (USA, Europe, Brazil) (En)	BL
+Michael Jackson's Moonwalker (USA, Europe, Brazil) (En) (Beta)	B
+Mickey's Ultimate Challenge (Brazil) (En)	BL
+Micro Machines (Europe)	BL
+Miracle Warriors - Seal of The Dark Lord (USA, Europe, Brazil) (En)	BL
+Miracle Warriors - Seal of The Dark Lord (USA, Europe, Brazil) (En) (Beta)	B
+Miracle Warriors Improvement [Hack by Penta Penguin]	B
+Missile Defense 3-D (USA, Europe, Brazil) (En)	BL
+Missile Defense 3-D (USA, Europe, Brazil) (En) (Sample)	B
+Monica no Castelo do Dragao (Brazil)	BL
+Monopoly (USA, Europe)	BL
+Monopoly (USA, Europe) (Beta 1)	B
+Monopoly (USA, Europe) (Beta 2)	B
+Monopoly (USA, Europe) (Rev A)	BL
+Montezuma's Revenge Featuring Panama Joe (USA)	BL
+Montezuma's Revenge Featuring Panama Joe (USA) (Beta)	B
+Mortal Kombat (Europe, Brazil) (En)	BL
+Mortal Kombat 3 (Brazil) (En)	BL
+Mortal Kombat II (Europe, Brazil) (En)	BL
+Ms. Pac-Man (Europe, Brazil) (En)	BL
+My Hero (USA, Europe, Brazil) (En)	BL
+NBA Jam (Europe) (Proto)	B
+Nekkyuu Koushien (Japan)	BL
+NewZealand Story, The (Europe)	BL
+Ninja (Japan)	BL
+Ninja Gaiden (Europe, Brazil) (En)	BL
+Ninja Gaiden (Europe, Brazil) (En) (Beta)	B
+Ninja, The (USA, Europe, Brazil) (En)	BL
+Olympic Gold (Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)	L
+Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv)	BL
+Opa Opa (Japan) (En)	BL
+Operation Wolf (Europe, Brazil) (En)	BL
+Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It)	BL
+OutRun (World)	BL
+OutRun 3-D (Europe, Brazil) (En)	BL
+OutRun 3-D (Europe, Brazil) (En) (Beta)	B
+OutRun Europa (Europe, Brazil) (En)	BL
+Pac-Mania (Europe)	BL
+Paperboy (Europe)	BL
+Paperboy (USA, Brazil) (En)	BL
+Parlour Games (USA, Europe)	BL
+Pat Riley Basketball (USA) (Proto)	B
+Penguin Adventure (Korea) (En) (Unl)	B
+Penguin Land (USA, Europe)	BL
+PGA Tour Golf (Europe)	BL
+Phantasy Star (Brazil)	B
+Phantasy Star (Brazil) (En)	L
+Phantasy Star (Japan)	BL
+Phantasy Star (Japan) [tr en SMS Power!]	B
+Phantasy Star (Korea) (Unl)	B
+Phantasy Star (USA, Europe)	BL
+Phantasy Star (USA, Europe) (Rev A)	BL
+Phantasy Star (World) (En) (Sega Ages)	BL
+Phantasy Star (World) (Ja) (Sega Ages)	BL
+Pit-Fighter (Brazil) (En)	BL
+Pit-Fighter (Europe)	BL
+Populous (Europe, Brazil) (En)	BL
+Poseidon Wars 3-D (USA, Europe, Brazil) (En)	BL
+Power Boggle Boggle (Korea) (En) (Unl)	B
+Power Strike (USA, Europe, Brazil) (En)	BL
+Power Strike II (Europe, Brazil) (En)	BL
+Predator 2 (Brazil) (En)	BL
+Predator 2 (Europe)	BL
+Prince of Persia (Europe, Brazil) (En)	BL
+Pro Wrestling (USA, Europe, Brazil) (En)	BL
+Pro Yakyuu, The - Pennant Race (Japan)	BL
+Psychic World (Europe, Brazil) (En)	BL
+Psycho Fox (USA, Europe, Brazil) (En)	BL
+Putt _ Putter (Europe, Brazil) (En)	L
+Putt _ Putter (Europe, Brazil) (En) (Beta)	B
+Putt _ Putter _ Minigolf (Europe, Brazil) (En)	B
+Puzzle Game (Korea) (En) (Unl)	B
+Quartet (USA, Europe)	BL
+Quest for the Shaven Yak Starring Ren Hoek _ Stimpy (Brazil) (En)	BL
+R-Type (World)	BL
+R-Type (World) (Beta)	B
+R.C. Grand Prix (USA, Europe, Brazil) (En)	BL
+R.C. Grand Prix (USA, Europe, Brazil) (En) (Beta)	B
+Rainbow Islands (Brazil) (En)	BL
+Rainbow Islands (Europe)	BL
+Rambo - First Blood Part II (USA)	BL
+Rambo III (USA, Europe, Brazil) (En)	BL
+Rampage (USA, Europe, Brazil) (En)	BL
+Rampart (Europe)	BL
+Rastan (USA, Europe, Brazil) (En)	BL
+Rastan (USA, Europe, Brazil) (En) (Beta)	B
+Reggie Jackson Baseball (USA)	BL
+Renegade (Europe, Brazil) (En)	BL
+Rescue Mission (USA, Europe, Brazil) (En)	BL
+Road Rash (Europe, Brazil) (En)	BL
+RoboCop 3 (Europe, Brazil) (En)	BL
+RoboCop versus The Terminator (Europe, Brazil) (En)	BL
+Rocky (World)	BL
+Running Battle (Europe, Brazil) (En)	BL
+Sagaia (Europe, Brazil) (En)	BL
+Samgukji III - Cheonha Jaengpae (Korea) (Unl)	B
+Sapo Xule - O Mestre do Kung Fu (Brazil)	BL
+Sapo Xule - S.O.S. Lagoa Poluida (Brazil, Portugal) (En)	BL
+Sapo Xule vs. Os Invasores do Brejo (Brazil)	BL
+Satellite 7 (Japan) (En)	BL
+Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)	BL
+Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es) (Beta)	B
+Scramble Spirits (Europe, Brazil) (En)	BL
+SDI (Japan) (En)	BL
+Secret Command (Europe)	BL
+Sega Chess (Europe, Brazil) (En)	BL
+Sega World Tournament Golf (Europe, Brazil) (En)	BL
+Seishun Scandal (Japan) (En)	BL
+Sensible Soccer (Europe)	BL
+Shadow Dancer - The Secret of Shinobi (Europe, Brazil) (En)	L
+Shadow Dancer - The Secret of Shinobi _ Shadow Dancer (Europe, Brazil) (En)	B
+Shadow of the Beast (Europe, Brazil) (En)	BL
+Shanghai (USA, Europe)	BL
+Shanghai (USA, Europe) (Beta)	B
+Shinobi (Japan, Brazil) (En)	BL
+Shinobi (USA, Europe, Brazil) (En) (Rev 1)	BL
+Shooting Gallery (USA, Europe, Brazil) (En)	L
+Shooting Gallery _ Shooting G. (USA, Europe, Brazil) (En)	B
+Simpsons, The - Bart vs. The Space Mutants (Europe, Brazil) (En)	BL
+Simpsons, The - Bart vs. The World (Europe, Brazil) (En)	BL
+Sitio do Picapau Amarelo (Brazil)	BL
+Sky Fighter (Korea) (En) (Unl)	B
+Sky Jaguar (Korea) (En) (HiCom) (Unl)	B
+Sky Jaguar (Korea) (En) (Samsung) (Unl)	B
+Slap Shot (Europe)	BL
+Slap Shot (Europe) (Sample)	B
+Slap Shot (USA, Europe, Brazil) (En)	BL
+Smurfs, The (Europe, Brazil) (En,Fr,De,Es)	BL
+Solomon no Kagi - Oujo Rihita no Namida (Japan)	BL
+Solomon no Kagi - Oujo Rihita no Namida (Japan) (Beta)	B
+Sonic 1 Improvement [Hack by Penta Penguin]	B
+Sonic Blast (Brazil) (En)	BL
+Sonic Chaos (Europe, Brazil) (En)	BL
+Sonic Chaos (Europe, Brazil) (En) (Beta)	B
+Sonic Spinball (Europe, Brazil) (En)	BL
+Sonic The Hedgehog (USA, Europe, Brazil) (En)	BL
+Sonic The Hedgehog 2 (Europe, Brazil) (En)	BL
+Sonic The Hedgehog 2 (Europe, Brazil) (En) (Rev 1)	BL
+Sonic's Edusoft (Europe) (Proto)	B
+Space Gun (Europe)	BL
+Space Harrier (Europe)	BL
+Space Harrier (Japan, USA) (En)	BL
+Space Harrier 3-D (USA, Europe, Brazil) (En)	L
+Space Harrier 3-D _ Space Harrier 3D (USA, Europe, Brazil) (En)	B
+Space Harrier 3D (Japan) (En)	BL
+Special Criminal Investigation (Europe)	BL
+Special Criminal Investigation (Europe) (Beta)	B
+Speedball (Europe)	BL
+Speedball (Europe) (Image Works)	B
+Speedball (Europe) (Rev 1)	BL
+Speedball (Europe) (Virgin)	B
+Speedball 2 (Europe)	BL
+SpellCaster (USA, Europe, Brazil) (En)	BL
+Spellcaster - SRAM save [Hack by Ichigobankai]	B
+Spider-Man (USA, Europe, Brazil) (En)	BL
+Spider-Man - Return of the Sinister Six (Europe, Brazil) (En)	BL
+Sports Pad Football (USA)	BL
+Sports Pad Soccer (Japan) (En)	BL
+Spy vs Spy (Japan) (En)	BL
+Spy vs Spy (Taiwan) (En) (Unl)	B
+Spy vs Spy (USA, Europe, Brazil) (En)	BL
+Star Wars (Europe, Brazil) (En)	BL
+Street Fighter II' (Brazil) (En)	BL
+Street Master (Korea) (En) (Unl)	B
+Streets of Rage (Europe, Brazil) (En)	BL
+Streets of Rage II (Europe, Brazil) (En)	BL
+Strider (USA, Europe, Brazil) (En)	BL
+Strider II (Europe, Brazil) (En)	BL
+Submarine Attack (Europe, Brazil) (En)	BL
+Suho Jeonsa (Korea) (Unl)	B
+Sukeban Deka II - Shoujo Tekkamen Densetsu (Japan)	BL
+Sukeban Deka II - Shoujo Tekkamen Densetsu (Japan) [T-En by enigmaopoeia and SSTranslations]	B
+Summer Games (Europe, Brazil) (En)	L
+Summer Games (Europe, Brazil) (En) (Beta 1)	B
+Summer Games (Europe, Brazil) (En) (Beta 2)	B
+Summer Games _ Jogos Olimpicos (Europe, Brazil) (En)	B
+Super Boy 4 (Korea) (En) (Unl)	B
+Super Boy II (Korea) (En) (Unl)	B
+Super Bubble Bobble (Korea) (En) (Unl)	B
+Super Futebol II (Brazil)	L
+Super Golf (Europe) (Beta)	B
+Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)	BL
+Super Monaco GP (Europe, Brazil) (En)	BL
+Super Monaco GP (Europe, Brazil) (En) (Beta)	B
+Super Monaco GP (USA)	BL
+Super Monaco GP (USA) (Beta 1)	B
+Super Monaco GP (USA) (Beta 2)	B
+Super Off Road (Europe)	BL
+Super Off Road (Europe) (Beta)	B
+Super Racing (Japan) (En)	BL
+Super Smash T.V. (Europe)	BL
+Super Space Invaders (Europe)	BL
+Super Tennis (USA, Europe)	BL
+Super Wonder Boy (Japan, Europe)	B
+Super Wonder Boy - Monster World (Japan)	BL
+Super Wonder Boy _ Wonder Boy (Japan, Europe) (En)	B
+Superman - The Man of Steel (Europe, Brazil) (En)	BL
+T2 - The Arcade Game (Europe)	BL
+Taito Chase H.Q. (Europe)	BL
+Taito Chase H.Q. (Europe) (Beta)	B
+Taz in Escape from Mars (Brazil) (En)	BL
+Taz-Mania (Europe, Brazil) (En)	BL
+Taz-Mania (Europe, Brazil) (En) (Beta)	B
+Tecmo World Cup '92 (Europe) (Beta)	B
+Tecmo World Cup '93 (Europe)	BL
+Teddy Boy (USA, Europe, Brazil) (En)	BL
+Teddy Boy Blues (Japan) (En)	BL
+Teddy Boy Blues (Japan) (En) (Proto) (Ep-MyCard)	B
+Tennis Ace (Europe, Brazil) (En)	L
+Tennis Ace _ Super Tennis (Europe, Brazil) (En)	B
+Tensai Bakabon (Japan)	BL
+Terminator 2 - Judgment Day (Europe)	BL
+Terminator, The (Brazil) (En)	BL
+Terminator, The (Europe)	BL
+Three Dragon Story, The (Korea) (En) (Unl)	B
+Thunder Blade (Japan) (En)	BL
+Thunder Blade (USA, Europe, Brazil) (En)	BL
+Time Soldiers (USA, Europe, Brazil) (En)	BL
+Tom _ Jerry (Europe, Brazil) (En) (Beta)	B
+Tom and Jerry - The Movie (Europe, Brazil) (En)	BL
+Toto World 3 (Korea) (En) (Unl)	B
+TransBot (USA, Europe, Brazil) (En)	BL
+TransBot (USA, Europe, Brazil) (En) (Beta)	B
+Trivial Pursuit - Genus Edition (Europe) (En,Fr,De,Es)	BL
+Ttoriui Moheom (Korea) (En) (Unl)	B
+Turma da Monica em - O Resgate (Brazil)	BL
+Ultima IV - Quest of the Avatar (Europe, Brazil) (En)	BL
+Ultima IV - Quest of the Avatar (Europe, Brazil) (En) (Beta)	B
+Ultimate Soccer (Europe, Brazil) (En,Fr,De,Es,It)	BL
+Vampire (Europe, Brazil) (En) (Beta)	B
+Vigilante (USA, Europe, Brazil) (En)	BL
+Virtua Fighter Animation (Brazil) (En)	BL
+Walter Payton Football (USA)	BL
+Wanted (USA, Europe, Brazil) (En)	BL
+Where in the World is Carmen Sandiego (Brazil)	BL
+Where in the World is Carmen Sandiego (USA)	BL
+Wimbledon (Brazil) (En)	L
+Wimbledon (Europe)	BL
+Wimbledon II (Europe, Brazil) (En)	L
+Wimbledon II _ Wimbledon (Europe, Brazil) (En)	B
+Winter Olympics (Brazil) (En,Fr,De,Es,It,Pt,Sv,No)	BL
+Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No)	BL
+Wolfchild (Europe, Brazil) (En)	BL
+Wonder Boy (Japan, Europe) (En)	L
+Wonder Boy (USA, Europe, Brazil) (En) (Rev 1)	BL
+Wonder Boy III - SRAM Save [Hack by Ichigobankai]	B
+Wonder Boy III - The Dragon's Trap (USA, Europe)	BL
+Wonder Boy III - The Dragon's Trap (World) (Digital) (Unl)	B
+Wonder Boy in Monster Land (USA, Europe)	BL
+Wonder Boy in Monster Land (USA, Europe) (Beta)	B
+Wonder Boy in Monster World (Europe)	BL
+Wonder Boy in Monster World (Europe) (Beta)	B
+Wonsiin (Korea) (En) (Unl)	B
+Woody Pop - Shinjinrui no Block Kuzushi (Japan) (En)	BL
+World Class Leaderboard (Europe, Brazil) (En)	BL
+World Cup Italia '90 (Europe, Brazil) (En)	L
+World Cup Italia '90 _ Super Futebol II (Europe, Brazil) (En)	B
+World Cup USA 94 (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)	BL
+World Games (Europe, Brazil) (En)	BL
+World Games (Europe, Brazil) (En) (Beta)	B
+World Grand Prix (Europe)	BL
+World Grand Prix (USA, Brazil) (En)	BL
+World Grand Prix (USA, Brazil) (En) (Beta)	B
+World Soccer (World)	L
+World Soccer _ Great Soccer _ Super Futebol (World)	B
+WWF Wrestlemania - Steel Cage Challenge (Europe, Brazil) (En)	BL
+X-Men - Mojo World (Brazil) (En)	BL
+Xenon 2 - Megablast (Europe)	BL
+Xenon 2 - Megablast (Europe) (Image Works)	B
+Xenon 2 - Megablast (Europe) (Rev 1)	BL
+Xenon 2 - Megablast (Europe) (Virgin)	B
+Ys (Japan)	BL
+Ys - The Vanished Omens (Proto)	B
+Ys - The Vanished Omens (USA, Europe, Brazil) (En)	L
+Ys - The Vanished Omens _ Y's (USA, Europe, Brazil) (En)	B
+Ys US Master System FM sound patch [Hack by SSTranslations]	B
+Zaxxon 3-D (World)	BL
+Zaxxon 3-D (World) (Beta)	B
+Zillion (Europe, Brazil) (En) (Rev 2)	BL
+Zillion (Japan, Europe) (En)	BL
+Zillion (USA, Europe) (Rev 1)	BL
+Zillion II - The Tri Formation (World)	BL
+Zillion II - The Tri Formation (World) (Beta)	B
+Zillion Slight Improvement [Hack by Johnny]	B
+Zool - Ninja of the 'Nth' Dimension (Europe)	BL
