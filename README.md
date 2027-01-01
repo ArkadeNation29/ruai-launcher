@@ -16,7 +16,13 @@ Status: **0.2.0-alpha**. Features and UI may still change. Tested mainly on one 
 - English and Indonesian, dynamic wallpaper colors
 
 ## Supported emulators
-PCE.emu, Lemuroid, PPSSPP, Dolphin and J2ME Loader. Only original emulator projects are targeted, not repackaged forks.
+| Emulator | Support |
+|---|---|
+| PCE.emu | Full |
+| PPSSPP | Full |
+| Dolphin | Full |
+| JL-Mod (J2ME) | Full |
+| Lemuroid | Partial: uses a workaround, not an integration Lemuroid officially provides, and needs extra setup |
 
 Ruai does not include any game, ROM or emulator. Use files you are allowed to use.
 
