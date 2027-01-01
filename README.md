@@ -55,3 +55,4 @@ The name **Ruai** and the Ruai logo (including `ic_fg.xml` and `ic_mono.xml`) ar
 - AndroidX and Jetpack Compose libraries, Apache License 2.0
 - Cover file name lists in `app/src/main/assets/thumbs` and cover downloads come from [libretro-thumbnails](https://github.com/libretro-thumbnails). Cover art belongs to its respective owners
 - Product and game names are trademarks of their owners. Ruai is not affiliated with them
+- The file name lists and cover art are not covered by Ruai's GPL license; libretro-thumbnails does not state a license for them
