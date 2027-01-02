@@ -21,13 +21,13 @@ class Store(ctx: Context) {
     fun last(g: Game): Long = g.timeIds.maxOfOrNull { last(it) } ?: 0L
 
     fun add(id: String, ms: Long, endedAt: Long) {
-        if (id in set("ig")) return   // S5: diabaikan = tidak direkam
+        if (id in set("ig") || dev.nat.hub.ui.EmuApps.untracked(p, id)) return   // S5: diabaikan = tidak direkam
         p.edit().putLong("t:$id", total(id) + ms).putLong("l:$id", maxOf(last(id), endedAt)).apply()
     }
 
     // --- riwayat harian: "d:<epochDay>:<id>" -> ms. Sesi lewat tengah malam dipecah per hari. ---
     fun addDaily(id: String, start: Long, end: Long) {
-        if (id in set("ig")) return   // S5
+        if (id in set("ig") || dev.nat.hub.ui.EmuApps.untracked(p, id)) return   // S5
         val zone = ZoneId.systemDefault()
         val e = p.edit()
         var cur = start
@@ -173,14 +173,15 @@ class Store(ctx: Context) {
 
     fun isIgnored(g: Game): Boolean {
         val ig = set("ig")
-        return idsOf(g).any { it in ig }
+        return idsOf(g).any { it in ig } || dev.nat.hub.ui.EmuApps.untracked(p, g.id)
     }
 
     /** Mengabaikan menghapus data pelacakan yang sudah ada (waktu, riwayat, terakhir main); melacak lagi mulai dari nol. */
     fun setIgnored(g: Game, on: Boolean) {
         val ids = idsOf(g).toSet()
         if (on) resetTime(g.timeIds)
-        p.edit().putStringSet("ig", if (on) set("ig") + ids else set("ig") - ids).apply()
+        p.edit().putStringSet("ig", if (on) set("ig") + ids else set("ig") - ids)
+            .putStringSet("emuTrack", if (on) set("emuTrack") - g.id else set("emuTrack") + g.id).apply()
     }
 
     fun isConcealed(g: Game): Boolean = g.id in set("hd")

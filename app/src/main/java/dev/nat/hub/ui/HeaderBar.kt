@@ -67,7 +67,15 @@ fun HomeHeader(
         else Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) { title(); Spacer(Modifier.width(Space.sm)); time() }
         if (showInfo) {
             IconButton(onClick = onInfo) {
-                BadgedBox(badge = { Badge() }) { Icon(Icons.Outlined.Info, stringResource(R.string.perm_title)) }
+                Box {
+                    Icon(Icons.Outlined.Info, stringResource(R.string.perm_title))
+                    // titik di sudut kotak ikon (di luar lingkaran "i"), diberi tepi supaya terpisah
+                    Box(
+                        Modifier.align(Alignment.TopEnd).offset(x = 3.dp, y = (-3).dp).size(11.dp)
+                            .background(MaterialTheme.colorScheme.surface, CircleShape).padding(1.5.dp)
+                            .background(androidx.compose.ui.res.colorResource(R.color.notice_red), CircleShape),
+                    )
+                }
             }
         }
         if (!wide) {

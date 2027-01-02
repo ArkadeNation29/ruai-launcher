@@ -12,8 +12,8 @@ android {
         applicationId = "com.an29.ruai"
         minSdk = 30
         targetSdk = 34
-        versionCode = 2
-        versionName = "0.2.0-alpha"
+        versionCode = 3
+        versionName = "0.2.1-alpha"
     }
 
     val ruaiStore = providers.gradleProperty("RUAI_STORE_FILE").orNull

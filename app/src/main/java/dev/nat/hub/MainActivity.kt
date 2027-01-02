@@ -478,10 +478,17 @@ private fun HubScreen(tick: Int, keys: SharedFlow<String>, padMode: Boolean, vau
     val missing = remember(named, rev) { store.warnedMissing() }   // S3
     val statuses = remember(named, rev) { named.associate { it.id to StatusLogic.effective(store.manualStatus(it.id), store.everOpened(it)) } }
     // filter multi-pilih + grup per platform (H3); urutan di dalam grup mengikuti mode urut
-    val view = remember(sorted, selection, statuses) {
+    val onlyEmu = dev.nat.hub.ui.EmuApps.KEY in selection.tags
+    val view = remember(sorted, selection, statuses, dev.nat.hub.ui.EmuApps.show, dev.nat.hub.ui.EmuApps.marked, dev.nat.hub.ui.EmuApps.unmarked, query) {
+        // emulator: hanya itu saat pill-nya dipilih; kalau tidak, disembunyikan (pencarian tetap menemukannya)
+        val listed = when {
+            onlyEmu -> sorted.filter { dev.nat.hub.ui.EmuApps.isEmulator(it.id) }
+            dev.nat.hub.ui.EmuApps.show || query.isNotBlank() -> sorted
+            else -> sorted.filterNot { dev.nat.hub.ui.EmuApps.isEmulator(it.id) }
+        }
         GroupFilter.apply(
-            sorted.map { GameFacts(it.id, it.platform, it.tags, statuses.getValue(it.id)) },
-            selection, PLATFORMS.map { it.id },
+            listed.map { GameFacts(it.id, it.platform, it.tags, statuses.getValue(it.id)) },
+            selection.copy(tags = selection.tags - dev.nat.hub.ui.EmuApps.KEY), PLATFORMS.map { it.id },
         )
     }
     val byId = remember(sorted) { sorted.associateBy { it.id } }
@@ -557,13 +564,14 @@ private fun HubScreen(tick: Int, keys: SharedFlow<String>, padMode: Boolean, vau
     val statusOptions = Status.values().filter { s -> visible.any { statuses[it.id] == s } }
     val hasNone = visible.any { it.platform == null }
     LaunchedEffect(platOptions, tagOptions, statusOptions, hasNone) {
-        selection = FilterNav.sanitize(selection, platOptions.toSet(), tagOptions.toSet() + statusOptions.map { it.key }, hasNone)
+        selection = FilterNav.sanitize(selection, platOptions.toSet(), tagOptions.toSet() + statusOptions.map { it.key } + dev.nat.hub.ui.EmuApps.KEY, hasNone)
     }
 
     // N1/N2: dua halaman (Home, Dashboard); tombol mengambang bisa dimatikan di Pengaturan (F4)
     val pager = rememberPagerState(pageCount = { 2 })
     var navButtons by remember { mutableStateOf(store.p.getBoolean("navButtons", true)) }
     remember { store.p.getBoolean("names", true).also { dev.nat.hub.ui.GridPrefs.names = it } }
+    remember { dev.nat.hub.ui.EmuApps.load(store.p) }
     remember { store.p.getBoolean("docked", false).also { dev.nat.hub.ui.BarPrefs.docked = it } }
     val hideBar = remember { dev.nat.hub.ui.HideOnScroll() }
     var gridTop by remember { mutableStateOf(0) }
@@ -661,7 +669,8 @@ private fun HubScreen(tick: Int, keys: SharedFlow<String>, padMode: Boolean, vau
 
             CollectionBar(
                 selection = selection, platforms = platOptions, tags = tagOptions,
-                statuses = statusOptions, hasUntagged = hasNone, wide = wide, onChange = { selection = it },
+                statuses = statusOptions, hasUntagged = hasNone, wide = wide,
+                hasEmulators = visible.any { dev.nat.hub.ui.EmuApps.isEmulator(it.id) }, onChange = { selection = it },
             )
             if (firstRun && shown.isEmpty() && query.isBlank()) {
                 Column(Modifier.fillMaxWidth().padding(20.dp)) {
@@ -1181,6 +1190,13 @@ private fun Tile(
         }
         DropdownMenu(expanded = menu, onDismissRequest = { menu = false }, modifier = Modifier.padKeys()) {
             Text(g.title, style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp))
+            if (g.kind == Kind.APP) {
+                val prefs = androidx.compose.ui.platform.LocalContext.current.getSharedPreferences("hub", 0)
+                DropdownMenuItem(
+                    text = { Text(stringResource(if (dev.nat.hub.ui.EmuApps.isEmulator(g.id)) R.string.menu_emu_unmark else R.string.menu_emu_mark)) },
+                    onClick = { menu = false; dev.nat.hub.ui.EmuApps.toggle(prefs, g.id) },
+                )
+            }
             if (g.kind == Kind.EMU) {
                 DropdownMenuItem(
                     text = { Text(stringResource(R.string.menu_find_cover)) }, leadingIcon = { Icon(Icons.Outlined.Search, null) },
@@ -1398,6 +1414,10 @@ private fun ViewDialog(
                     OptionGroup(stringResource(R.string.opt_names), listOf(true, false), dev.nat.hub.ui.GridPrefs.names, showHide) {
                         dev.nat.hub.ui.GridPrefs.names = it
                         ctx.getSharedPreferences("hub", 0).edit().putBoolean("names", it).apply()
+                    }
+                    OptionGroup(stringResource(R.string.opt_emu), listOf(true, false), dev.nat.hub.ui.EmuApps.show, showHide) {
+                        dev.nat.hub.ui.EmuApps.show = it
+                        ctx.getSharedPreferences("hub", 0).edit().putBoolean("showEmu", it).apply()
                     }
                     OptionGroup(stringResource(R.string.opt_sort), SortMode.values().toList(), sort, { stringResource(it.labelRes) }, onSort)
                     OptionGroup(stringResource(R.string.opt_orient), OrientMode.values().toList(), orient, { stringResource(it.labelRes) }, onOrient)

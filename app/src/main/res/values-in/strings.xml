@@ -331,4 +331,8 @@
     <string name="db_sort_name">Nama</string>
     <string name="db_last">Terakhir %1$s</string>
     <string name="db_empty">Belum ada catatan.</string>
+    <string name="filter_emulator">Emulator</string>
+    <string name="opt_emu">App emulator di All</string>
+    <string name="menu_emu_mark">Tandai sebagai emulator</string>
+    <string name="menu_emu_unmark">Bukan emulator</string>
 </resources>

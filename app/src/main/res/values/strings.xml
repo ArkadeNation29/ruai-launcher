@@ -350,4 +350,8 @@
     <string name="db_sort_name">Name</string>
     <string name="db_last">Last played %1$s</string>
     <string name="db_empty">Nothing recorded yet.</string>
+    <string name="filter_emulator">Emulator</string>
+    <string name="opt_emu">Emulator apps in All</string>
+    <string name="menu_emu_mark">Mark as emulator</string>
+    <string name="menu_emu_unmark">Not an emulator</string>
 </resources>

@@ -2,7 +2,7 @@
 
 **Where your games gather.** An Android game library and launcher that keeps track of what you play and for how long.
 
-Status: **0.2.0-alpha**. Features and UI may still change. Tested mainly on one phone.
+Status: **0.2.1-alpha**. Features and UI may still change. Tested mainly on one phone.
 
 > *Ringkasnya:* Ruai adalah rak untuk semua game di HP kamu, dari app Android sampai ROM emulator, lengkap dengan catatan waktu main.
 
@@ -22,7 +22,7 @@ Status: **0.2.0-alpha**. Features and UI may still change. Tested mainly on one 
 | PPSSPP | Full |
 | Dolphin | Full |
 | JL-Mod (J2ME) | Full |
-| Lemuroid | Partial: uses a workaround, not an integration Lemuroid officially provides, and needs extra setup |
+| Lemuroid | Not available for now: per-game launch needs a helper that is not part of Ruai yet |
 
 Ruai does not include any game, ROM or emulator. Use files you are allowed to use.
 
@@ -36,6 +36,15 @@ Android 11 or newer.
 | Internet | Download cover art when you ask for it |
 
 Play time is recorded from the moment Ruai starts tracking; earlier play is not known.
+
+## For game developers
+Ruai lists an Android app automatically when it declares itself as a game:
+
+```xml
+<application android:appCategory="game">
+```
+
+Apps without it can still be added by hand with the + button.
 
 ## Building
 Requires JDK 17 and Android SDK 35.

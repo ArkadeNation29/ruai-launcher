@@ -64,12 +64,18 @@ fun CollectionBar(
     statuses: List<Status>,
     hasUntagged: Boolean,
     wide: Boolean,
+    hasEmulators: Boolean,
     onChange: (Selection) -> Unit,
 ) {
     val pills = ArrayList<Triple<String, Boolean, () -> Unit>>()
     pills += Triple(stringResource(R.string.filter_all), FilterNav.count(selection) == 0) { onChange(Selection()) }
     for (id in platforms) {
         pills += Triple(platformName(id), id in selection.platforms) { onChange(selection.copy(platforms = selection.platforms.toggled(id))) }
+    }
+    if (hasEmulators) {
+        pills += Triple(stringResource(R.string.filter_emulator), EmuApps.KEY in selection.tags) {
+            onChange(selection.copy(tags = selection.tags.toggled(EmuApps.KEY)))
+        }
     }
     if (hasUntagged) {
         pills += Triple(stringResource(R.string.filter_untagged), selection.includeUntagged) {
